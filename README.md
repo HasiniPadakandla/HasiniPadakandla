@@ -65,9 +65,3 @@ I enjoy building practical projects, and continuously improving my skills throug
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=HasiniPadakandla&theme=tokyonight" height="170"/>
 </p>
-
----
-
-## 📈 Contribution Graph
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=HasiniPadakandla&theme=tokyo-night)
