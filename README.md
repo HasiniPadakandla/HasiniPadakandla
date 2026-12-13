@@ -162,27 +162,3 @@ My current focus areas include:
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=HasiniPadakandla&theme=tokyonight&hide_border=true" height="170"/>
 </p>
-
----
-
-## 🌐 Let's Connect
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/hasini-padakandla/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:hasinipadakandla@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact-red?logo=gmail&logoColor=white"/>
-  </a>
-  <a href="https://github.com/HasiniPadakandla">
-    <img src="https://img.shields.io/badge/GitHub-Follow-black?logo=github&logoColor=white"/>
-  </a>
-</p>
-
----
-
-<h3 align="center">💡 Learn • Build • Experiment • Innovate</h3>
-
-<p align="center">
-  <i>Turning ideas into intelligent solutions through AI and technology.</i>
-</p>
